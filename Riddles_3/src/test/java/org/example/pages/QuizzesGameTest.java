@@ -37,14 +37,4 @@ public class QuizzesGameTest extends BaseTest {
 
         assertFalse(gamesPage.isGoodLuckTextVisible());
     }
-
-//    @Test
-//    public void loggedOutPlayerCannotJoinGame() {
-//        gamesPage = new GamesPage(driver);
-//        gamesPage.joinGame(1);
-//
-//        String currentUrl = driver.getCurrentUrl();
-//
-//        assertTrue(currentUrl.contains("login"));
-//    }
 }

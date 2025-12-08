@@ -36,6 +36,8 @@ public class MyQuizzesPageTest extends BaseTest {
         int beforeCount = myQuizzesPage.getQuizCount();
         myQuizzesPage.deleteQuiz(0, true);
         int afterCount = myQuizzesPage.getQuizCount();
+        System.out.println(beforeCount);
+        System.out.println(afterCount);
         assertTrue(afterCount < beforeCount);
     }
 
@@ -46,5 +48,4 @@ public class MyQuizzesPageTest extends BaseTest {
         int afterCount = myQuizzesPage.getQuizCount();
         assertTrue(afterCount == beforeCount);
     }
-
 }
